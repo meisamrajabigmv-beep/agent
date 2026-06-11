@@ -1,0 +1,976 @@
+[
+  {
+    "timestamp": "2026-05-28T12:14:57.756037",
+    "event_type": "code_written",
+    "description": "Wrote code for: يک ماشين حساب مهندسي با کلاس تايپ هينت بنويس",
+    "context": {
+      "task": "يک ماشين حساب مهندسي با کلاس تايپ هينت بنويس",
+      "code_length": 4644,
+      "error": null,
+      "code_preview": "برای ایجاد یک ماشین حساب مهندسی حرفه‌ای با استفاده از Type Hints و رعایت تمامی اصول کدنویسی حرفه‌ای، می‌توانیم از طراحی شی‌گرایی استفاده کنیم. در اینجا یک نمونه ساده از یک ماشین حساب مهندسی ارائه می‌ش..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-28T12:56:23.267695",
+    "event_type": "code_written",
+    "description": "Wrote code for: يک برنامه بنويس که اعداد يک تا ده را چاپ کند",
+    "context": {
+      "task": "يک برنامه بنويس که اعداد يک تا ده را چاپ کند",
+      "code_length": 2062,
+      "error": null,
+      "code_preview": "برای نوشتن یک برنامه که اعداد 1 تا 10 را چاپ کند، می‌توانیم از یک کلاس ساده استفاده کنیم که مسئولیت چاپ اعداد را بر عهده دارد. این برنامه همچنین شامل استفاده از Type Hints، Docstring و Error Handling ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-28T13:11:08.243889",
+    "event_type": "code_written",
+    "description": "Wrote code for: يک کد پايتون بنويس که اعداد يک تا ده را چاپ کنه",
+    "context": {
+      "task": "يک کد پايتون بنويس که اعداد يک تا ده را چاپ کنه",
+      "code_length": 1952,
+      "error": null,
+      "code_preview": "برای نوشتن یک کد حرفه‌ای که اعداد یک تا ده را چاپ کند، می‌توانیم از کلاس‌ها و اصولی که در کدنویسی حرفه‌ای استفاده می‌شود بهره ببریم. در اینجا یک راه‌حل کامل و حرفه‌ای ارائه می‌شود:\n\n```python\nfrom typ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T09:42:27.764721",
+    "event_type": "code_written",
+    "description": "Wrote code for: يک ماشين حساب ساده با جمع و تفريق بنويس",
+    "context": {
+      "task": "يک ماشين حساب ساده با جمع و تفريق بنويس",
+      "code_length": 3518,
+      "error": null,
+      "code_preview": "برای نوشتن یک ماشین حساب ساده که قابلیت‌های جمع و تفریق را دارد، می‌توانیم از یک کلاس استفاده کنیم که عملیات مورد نظر را به صورت متد‌های داخلی پیاده‌سازی کند. همچنین می‌توانیم از الگوی طراحی \"Facade\" ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T10:43:47.250130",
+    "event_type": "code_written",
+    "description": "Wrote code for: يک ماشين حساب ساده بنويس",
+    "context": {
+      "task": "يک ماشين حساب ساده بنويس",
+      "code_length": 2944,
+      "error": null,
+      "code_preview": "برای ایجاد یک ماشین حساب ساده که عملیات اصلی جمع، تفریق، ضرب و تقسیم را انجام دهد، بهتر است از طراحی شی‌گرا (OOP) استفاده کنیم تا کد مقیاس‌پذیر و قابل نگهداری باشد. در ادامه، یک راه‌حل حرفه‌ای با رعای..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T11:07:58.159876",
+    "event_type": "code_written",
+    "description": "Wrote code for: يه ماشين حساب بنويس",
+    "context": {
+      "task": "يه ماشين حساب بنويس",
+      "code_length": 3229,
+      "error": null,
+      "code_preview": "برای ایجاد یک ماشین حساب حرفه‌ای و مقیاس‌پذیر، ابتدا باید به طراحی کلاس‌ها و ساختار کلی برنامه فکر کنیم. در اینجا یک پیاده‌سازی ساده اما کامل از یک ماشین حساب با استفاده از اصول شیءگرایی و رعایت قوانی..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T11:17:45.480017",
+    "event_type": "code_written",
+    "description": "Wrote code for: يه ماشين حساب بنويس",
+    "context": {
+      "task": "يه ماشين حساب بنويس",
+      "code_length": 2808,
+      "error": null,
+      "code_preview": "برای پیاده‌سازی یک ماشین حساب ساده، می‌توانیم از اصول شی‌گرایی و الگوهای طراحی مناسب استفاده کنیم. در این راه‌حل، از الگوی طراحی \"استراتژی\" برای پیاده‌سازی عملیات مختلف استفاده خواهیم کرد. همچنین، از ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T11:19:55.369996",
+    "event_type": "code_written",
+    "description": "Wrote code for: يه ماشيين حساب بنويس",
+    "context": {
+      "task": "يه ماشيين حساب بنويس",
+      "code_length": 3071,
+      "error": null,
+      "code_preview": "برای ایجاد یک ماشین حساب ساده با رعایت اصول مهندسی نرم‌افزار حرفه‌ای، می‌توانیم از کلاس‌ها و مفاهیم شیءگرایی استفاده کنیم. در اینجا یک نمونه از پیاده‌سازی ماشین حساب با چهار عملیات اصلی (جمع، تفریق، ض..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T11:33:30.798736",
+    "event_type": "code_written",
+    "description": "Wrote code for: يه ماشين حساب بنويس",
+    "context": {
+      "task": "يه ماشين حساب بنويس",
+      "code_length": 3561,
+      "error": null,
+      "code_preview": "برای نوشتن یک ماشین حساب، می‌توانیم از طراحی شیءگرا استفاده کنیم. این کار به ما اجازه می‌دهد تا کد را به صورت ماژولار و قابل نگهداری بنویسیم. در اینجا، یک ماشین حساب ساده با عملیات جمع، تفریق، ضرب و ت..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T12:10:20.822919",
+    "event_type": "code_written",
+    "description": "Wrote code for: يه ماشين حساب فوق پيشرفنه داراي يو اي و گرافيک فوقل اده پيشرفته بنويس",
+    "context": {
+      "task": "يه ماشين حساب فوق پيشرفنه داراي يو اي و گرافيک فوقل اده پيشرفته بنويس",
+      "code_length": 4170,
+      "error": null,
+      "code_preview": "برای نوشتن یک ماشین حساب پیشرفته با رابط کاربری گرافیکی، می‌توانیم از کتابخانه‌هایی مانند `Tkinter` در پایتون استفاده کنیم که به ما امکان ایجاد یک رابط کاربری گرافیکی ساده و کارا را می‌دهد. در اینجا ی..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T12:47:07.716413",
+    "event_type": "code_written",
+    "description": "Wrote code for: یک ماشین حساب با پنجره گرافیکی (GUI) با استفاده از customtkinter بساز.\nدکمه‌های 0-9 و عملیات + - * / = داشته باشد.\nپنجره ماشین حساب جدا از برنامه اصلی باز شود.",
+    "context": {
+      "task": "یک ماشین حساب با پنجره گرافیکی (GUI) با استفاده از customtkinter بساز.\nدکمه‌های 0-9 و عملیات + - * / = داشته باشد.\nپنجره ماشین حساب جدا از برنامه اصلی باز شود.",
+      "code_length": 4779,
+      "error": null,
+      "code_preview": "برای ساخت ماشین حساب با پنجره گرافیکی (GUI) با استفاده از کتابخانه `customtkinter`، ابتدا باید مطمئن شوید که این کتابخانه نصب شده است. اگر نصب نیست، می‌توانید با دستور زیر آن را نصب کنید:\n\n```bash\npip..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:17:23.856685",
+    "event_type": "code_written",
+    "description": "Wrote code for: یک تابع بنویس که دو عدد را با هم جمع کند. تابع باید type hints و docstring داشته باشد.",
+    "context": {
+      "task": "یک تابع بنویس که دو عدد را با هم جمع کند. تابع باید type hints و docstring داشته باشد.",
+      "code_length": 2272,
+      "error": null,
+      "code_preview": "در اینجا یک راه‌حل حرفه‌ای برای جمع دو عدد ارائه می‌شود، که شامل استفاده از Type Hints، Docstring، و رعایت اصول کدنویسی حرفه‌ای است:\n\n### کد:\n\n```python\nclass Calculator:\n    \"\"\"\n    A class to perfor..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:17:49.001329",
+    "event_type": "test_comprehensive",
+    "description": "Tested: یک تابع بنویس که دو عدد را با هم جمع کند. تابع بای",
+    "context": {
+      "code_length": 1447,
+      "final_score": 88.0,
+      "test_duration": 0.1762397289276123,
+      "errors_count": 0,
+      "warnings_count": 0
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:45:19.693623",
+    "event_type": "code_written",
+    "description": "Wrote code for: یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:\n\n1. اضافه کردن کتاب (عنوان، نویسنده، سال انتشار، ژانر)\n2. حذف کتاب\n3. جستجوی کتاب بر اساس عنوان یا نویسنده\n4. نمایش لیست همه کتاب‌ها\n5. ذخیره و بارگذاری اطلاعات در فایل JSON\n6. محاسبه آمار (تعداد کتاب‌ها، کتاب‌های هر ژانر، قدیمی‌ترین کتاب)\n\nالزامات فنی:\n- استفاده از Type Hints برای همه توابع\n- Docstring کامل برای همه کلاس‌ها و متدها\n- Error Handling کامل\n- کلاس‌بندی مناسب با Single Responsibility\n- Unit Tests حداقل برای 5 عملکرد اصلی\n- رابط کاربری ساده CLI (خط فرمان)\n\nکد باید کاملاً حرفه‌ای و قابل توسعه باشد.",
+    "context": {
+      "task": "یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:\n\n1. اضافه کردن کتاب (عنوان، نویسنده، سال انتشار، ژانر)\n2. حذف کتاب\n3. جستجوی کتاب بر اساس عنوان یا نویسنده\n4. نمایش لیست همه کتاب‌ها\n5. ذخیره و بارگذاری اطلاعات در فایل JSON\n6. محاسبه آمار (تعداد کتاب‌ها، کتاب‌های هر ژانر، قدیمی‌ترین کتاب)\n\nالزامات فنی:\n- استفاده از Type Hints برای همه توابع\n- Docstring کامل برای همه کلاس‌ها و متدها\n- Error Handling کامل\n- کلاس‌بندی مناسب با Single Responsibility\n- Unit Tests حداقل برای 5 عملکرد اصلی\n- رابط کاربری ساده CLI (خط فرمان)\n\nکد باید کاملاً حرفه‌ای و قابل توسعه باشد.",
+      "code_length": 10110,
+      "error": null,
+      "code_preview": "در اینجا یک راه‌حل کامل و حرفه‌ای برای برنامه مدیریت کتابخانه ارائه می‌شود که تمام الزامات را رعایت می‌کند.\n\n### فایل اصلی برنامه: `library_manager.py`\n\n```python\nimport json\nfrom typing import List, ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:45:58.381930",
+    "event_type": "test_result",
+    "description": "Tested: یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:",
+    "context": {
+      "code_length": 7849,
+      "final_score": 91.0,
+      "test_duration": 15.131534099578857,
+      "errors_count": 1,
+      "warnings_count": 0
+    },
+    "result": "failure",
+    "lesson_learned": "کد را خط به خط بررسی کن. از print برای دیباگ استفاده کن.; کیفیت کد خوب است! 👍"
+  },
+  {
+    "timestamp": "2026-05-30T13:46:13.453041",
+    "event_type": "test_result",
+    "description": "Tested: یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:",
+    "context": {
+      "code_length": 7849,
+      "final_score": 91.0,
+      "test_duration": 15.069220066070557,
+      "errors_count": 1,
+      "warnings_count": 0
+    },
+    "result": "failure",
+    "lesson_learned": "کد را خط به خط بررسی کن. از print برای دیباگ استفاده کن.; کیفیت کد خوب است! 👍"
+  },
+  {
+    "timestamp": "2026-05-30T13:46:28.504782",
+    "event_type": "test_result",
+    "description": "Tested: یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:",
+    "context": {
+      "code_length": 7849,
+      "final_score": 91.0,
+      "test_duration": 15.04983377456665,
+      "errors_count": 1,
+      "warnings_count": 0
+    },
+    "result": "failure",
+    "lesson_learned": "کد را خط به خط بررسی کن. از print برای دیباگ استفاده کن.; کیفیت کد خوب است! 👍"
+  },
+  {
+    "timestamp": "2026-05-30T13:52:21.665744",
+    "event_type": "code_written",
+    "description": "Wrote code for: یک نرم‌افزار مدیریت پروژه (Project Manager) با قابلیت‌های زیر بنویس:\n\n═══════════════════════════════════════════════════════════════════\n📋 ویژگی‌های اصلی:\n═══════════════════════════════════════════════════════════════════\n\n1. مدیریت پروژه‌ها:\n   - ایجاد پروژه جدید (عنوان، توضیحات، ددلاین، اولویت)\n   - حذف پروژه\n   - ویرایش پروژه\n   - جستجوی پروژه\n\n2. مدیریت تسک‌ها (وظایف):\n   - اضافه کردن تسک به پروژه\n   - تعیین وضعیت (در انتظار، در حال انجام، انجام شده)\n   - تعیین اولویت (کم، متوسط، بالا، فوری)\n   - تعیین تاریخ ددلاین برای هر تسک\n   - ویرایش و حذف تسک\n\n3. آمار و گزارش‌گیری:\n   - نمایش آمار کلی پروژه‌ها\n   - نمودار پیشرفت (با درصد)\n   - گزارش تسک‌های عقب افتاده\n   - گزارش تسک‌های امروز\n\n4. ذخیره‌سازی پیشرفته:\n   - ذخیره خودکار در دیتابیس SQLite\n   - امکان خروجی گرفتن به CSV/JSON\n   - قابلیت بازیابی از فایل پشتیبان\n\n5. رابط کاربری:\n   - پنجره اصلی با CustomTkinter\n   - تب‌های جداگانه (پروژه‌ها، تسک‌ها، آمار، تنظیمات)\n   - درخت‌نمای پروژه‌ها\n   - جدول نمایش تسک‌ها با قابلیت مرتب‌سازی\n   - نوار پیشرفت (Progress Bar)\n   - Tooltip و راهنمای کاربر\n\n═══════════════════════════════════════════════════════════════════\n🔧 الزامات فنی:\n═══════════════════════════════════════════════════════════════════\n\n1. Type Hints برای همه توابع\n2. Docstring کامل (Google Style)\n3. Error Handling جامع\n4. کلاس‌بندی اصولی (حداقل 5 کلاس)\n5. Unit Tests (حداقل 7 تست)\n6. دیتابیس SQLite با SQLAlchemy یا sqlite3\n7. Threading برای عملیات سنگین\n8. Logging کامل (فایل لاگ)\n9. تم روشن/تاریک قابل تغییر\n10. قابلیت ذخیره و بارگذاری تنظیمات\n\n═══════════════════════════════════════════════════════════════════\n🎨 ظاهر برنامه:\n═══════════════════════════════════════════════════════════════════\n\n- رنگ‌بندی حرفه‌ای (تاریک با هایلایت آبی)\n- فونت مناسب فارسی\n- آیکون‌های زیبا (برای دکمه‌ها و منوها)\n- اندازه پنجره 1200x800 با قابلیت تغییر سایز\n- وضعیت نمایش در نوار پایین (Status Bar)\n\n═══════════════════════════════════════════════════════════════════\n✅ تحویل نهایی:\n═══════════════════════════════════════════════════════════════════\n\nکد کامل باید در یک فایل main.py باشد و با دستور python main.py اجرا شود.\nبرنامه باید بدون خطا اجرا شود و همه قابلیت‌ها کار کند.",
+    "context": {
+      "task": "یک نرم‌افزار مدیریت پروژه (Project Manager) با قابلیت‌های زیر بنویس:\n\n═══════════════════════════════════════════════════════════════════\n📋 ویژگی‌های اصلی:\n═══════════════════════════════════════════════════════════════════\n\n1. مدیریت پروژه‌ها:\n   - ایجاد پروژه جدید (عنوان، توضیحات، ددلاین، اولویت)\n   - حذف پروژه\n   - ویرایش پروژه\n   - جستجوی پروژه\n\n2. مدیریت تسک‌ها (وظایف):\n   - اضافه کردن تسک به پروژه\n   - تعیین وضعیت (در انتظار، در حال انجام، انجام شده)\n   - تعیین اولویت (کم، متوسط، بالا، فوری)\n   - تعیین تاریخ ددلاین برای هر تسک\n   - ویرایش و حذف تسک\n\n3. آمار و گزارش‌گیری:\n   - نمایش آمار کلی پروژه‌ها\n   - نمودار پیشرفت (با درصد)\n   - گزارش تسک‌های عقب افتاده\n   - گزارش تسک‌های امروز\n\n4. ذخیره‌سازی پیشرفته:\n   - ذخیره خودکار در دیتابیس SQLite\n   - امکان خروجی گرفتن به CSV/JSON\n   - قابلیت بازیابی از فایل پشتیبان\n\n5. رابط کاربری:\n   - پنجره اصلی با CustomTkinter\n   - تب‌های جداگانه (پروژه‌ها، تسک‌ها، آمار، تنظیمات)\n   - درخت‌نمای پروژه‌ها\n   - جدول نمایش تسک‌ها با قابلیت مرتب‌سازی\n   - نوار پیشرفت (Progress Bar)\n   - Tooltip و راهنمای کاربر\n\n═══════════════════════════════════════════════════════════════════\n🔧 الزامات فنی:\n═══════════════════════════════════════════════════════════════════\n\n1. Type Hints برای همه توابع\n2. Docstring کامل (Google Style)\n3. Error Handling جامع\n4. کلاس‌بندی اصولی (حداقل 5 کلاس)\n5. Unit Tests (حداقل 7 تست)\n6. دیتابیس SQLite با SQLAlchemy یا sqlite3\n7. Threading برای عملیات سنگین\n8. Logging کامل (فایل لاگ)\n9. تم روشن/تاریک قابل تغییر\n10. قابلیت ذخیره و بارگذاری تنظیمات\n\n═══════════════════════════════════════════════════════════════════\n🎨 ظاهر برنامه:\n═══════════════════════════════════════════════════════════════════\n\n- رنگ‌بندی حرفه‌ای (تاریک با هایلایت آبی)\n- فونت مناسب فارسی\n- آیکون‌های زیبا (برای دکمه‌ها و منوها)\n- اندازه پنجره 1200x800 با قابلیت تغییر سایز\n- وضعیت نمایش در نوار پایین (Status Bar)\n\n═══════════════════════════════════════════════════════════════════\n✅ تحویل نهایی:\n═══════════════════════════════════════════════════════════════════\n\nکد کامل باید در یک فایل main.py باشد و با دستور python main.py اجرا شود.\nبرنامه باید بدون خطا اجرا شود و همه قابلیت‌ها کار کند.",
+      "code_length": 7596,
+      "error": null,
+      "code_preview": "ایجاد چنین نرم‌افزاری یک پروژه پیچیده و کامل است که نیاز به زمان و تمرکز بالا دارد. با توجه به الزامات فنی، من یک نمونه اولیه از نرم‌افزار مدیریت پروژه را طراحی می‌کنم که پایه‌های اصلی را شامل شود. سپ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:53:12.136754",
+    "event_type": "code_written",
+    "description": "Wrote code for: کدی که دادی ناقص است. لطفاً کد کامل و اجرایی نرم‌افزار مدیریت پروژه را با CustomTkinter بنویس. تمام قابلیت‌هایی که گفتم باید کار کند. حداقل 500 خط کد کامل و اجرایی بده.",
+    "context": {
+      "task": "کدی که دادی ناقص است. لطفاً کد کامل و اجرایی نرم‌افزار مدیریت پروژه را با CustomTkinter بنویس. تمام قابلیت‌هایی که گفتم باید کار کند. حداقل 500 خط کد کامل و اجرایی بده.",
+      "code_length": 8609,
+      "error": null,
+      "code_preview": "نوشتن یک نرم‌افزار کامل مدیریت پروژه با تمام قابلیت‌های ذکر شده در یک پاسخ واحد امکان‌پذیر نیست زیرا نیازمند توضیحات مفصل، طراحی دقیق، و کدنویسی گسترده است. با این حال، من یک نسخه کامل‌تر و اجرایی از ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:54:58.152686",
+    "event_type": "test_analysis",
+    "description": "Analyzed: کدی که دادی ناقص است. لطفاً کد کامل و اجرایی نرم‌ا",
+    "context": {
+      "code_length": 7650,
+      "final_score": 75.0,
+      "errors_count": 0,
+      "program_type": "interactive_menu"
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:55:49.106787",
+    "event_type": "code_written",
+    "description": "Wrote code for: کد مدیریت پروژه که نوشتی ناقص است. لطفاً توابع _add_project و _add_task را کامل کن تا واقعاً پروژه و تسک به دیتابیس اضافه شوند. همچنین جدول‌ها را با داده‌های واقعی پر کن.",
+    "context": {
+      "task": "کد مدیریت پروژه که نوشتی ناقص است. لطفاً توابع _add_project و _add_task را کامل کن تا واقعاً پروژه و تسک به دیتابیس اضافه شوند. همچنین جدول‌ها را با داده‌های واقعی پر کن.",
+      "code_length": 10953,
+      "error": null,
+      "code_preview": "اکنون کد را اصلاح و تکمیل می‌کنم تا قابلیت افزودن پروژه و تسک به دیتابیس فراهم شود. همچنین جدول‌ها با داده‌های واقعی پر خواهند شد.\n\n### کد کامل و اصلاح‌شده: `main.py`\n```python\nimport sqlite3\nfrom tki..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-05-30T13:55:55.810428",
+    "event_type": "test_analysis",
+    "description": "Analyzed: کد مدیریت پروژه که نوشتی ناقص است. لطفاً توابع _ad",
+    "context": {
+      "code_length": 10185,
+      "final_score": 74.0,
+      "errors_count": 0,
+      "program_type": "interactive_menu"
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-06-01T09:13:32.459986",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601091331472283404AurzzL00)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T09:15:18.728032",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601091517737371323UMXW6jcp)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T09:16:13.507964",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601091612519933900x7siYVV0)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T09:17:59.791449",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601091758793012336hBHrFe0G)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T09:18:40.442149",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606010918394445829716zfOuqvE)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T09:28:56.757543",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601092855768814500T15jnPBQ)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:43:09.996053",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601104309139528159W21E9Lz)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:43:40.607832",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601104339618446751Ns9Pn7v3)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:44:19.858413",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601104418876538866y6IUfatm)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:44:22.242850",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601104421257601115HBIHbeZT)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:49:03.986667",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606011049032584033dj4bDozA)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:54:40.705328",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606011054397219754892zDQBm2y)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T10:55:20.457943",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 2026060110551947521786113MiAhqi)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T11:28:11.164530",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 502"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T11:28:20.384941",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601112819400384640P2l54QGa)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T11:29:32.411950",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601112931429508297OIRBD8hV)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T11:36:52.153068",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601113651171744486SrNzlGnQ)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-01T11:40:26.814262",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260601114025833434796nDMwZhwa)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T10:33:27.648276",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T10:35:22.050040",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T10:35:44.948221",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T10:40:29.078877",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Error connecting to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T10:40:49.363312",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:26:06.667106",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:26:29.730599",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:27:00.971070",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:35:20.701075",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:39:18.441538",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602113915903961654cB8WRThn)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:39:20.283807",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:39:51.258122",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602113948736313431NiMZf74j)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:39:53.183341",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:40:04.770061",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602114002251269557JIUwD3lM)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:40:06.688809",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:41:45.685461",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 2026060211414316500917229WZh5wm)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:41:47.535916",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Ollama Error: 404"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T11:56:34.386047",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602115631864031022Z6eN5uhb)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T12:04:28.412037",
+    "event_type": "code_written",
+    "description": "Wrote code for: ه من بگو چطور می‌توانم یک ماشین حساب در پایتون بسازم؟",
+    "context": {
+      "task": "ه من بگو چطور می‌توانم یک ماشین حساب در پایتون بسازم؟",
+      "code_length": 889,
+      "error": null,
+      "code_preview": "با این مثال، خودتان به صورت ساده از توابع و کلاسها به برنامه‌نویسی پایتون می‌توانند استفاده کنند. ابتدا، ما در نظر داریم چگونه می‌توانیم یک اتصال به جستجوی سرزمتی را بررسی کنیم:\n\n```python\nimport requ..."
+    },
+    "result": "success",
+    "lesson_learned": null
+  },
+  {
+    "timestamp": "2026-06-02T13:34:05.896173",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602133405638521032LIVgZDrT)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:02:50.521781",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602140250478666221XZwcFMRK)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:03:13.427786",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602140313386392139H26mUqKP)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:10:41.692935",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606021410416404239002N5fQ3RM)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:10:45.598280",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "Error connecting to Ollama: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/generate (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:11:41.536571",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "زمان پاسخ‌دهی به پایان رسید."
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:12:49.225438",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602141249179472485Dtkt1oyv)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:17:45.746832",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602141745701101242RqiN8WJX)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:18:28.106661",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 2026060214182865169824ZfTQcKhK)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:27:15.649507",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606021427154820304873S87viuU)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:30:23.770971",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602143023725394941WXKIsYGw)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:32:04.803055",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602143204747913434g8Co0Br2)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T14:32:41.327492",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602143241281065738t3hWYXbC)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T15:59:01.001824",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606021559009569651282LETqWPF)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T16:00:10.442070",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602160010396738480ScOkz5xV)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T16:04:15.163420",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 202606021604151207249030LMOjK0U)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-02T16:06:34.327332",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260602160634283970339PCyfUjMW)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-03T09:03:06.384177",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260603090304791737929lkPmx0Vr)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-03T09:08:04.347084",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260603090802759448335Zc2uDX7w)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-03T09:11:34.876412",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260603091133267646973dtCG0QHC)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-03T09:20:40.084191",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای API: 403 - {'message': 'insufficient user quota, remaining quota: ＄-0.005122 额度 (request id: 20260603092038471779436B0hOnGoM)', 'type': 'gap_api_error', 'param': '', 'code': 'insufficient_user_quota'}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-09T10:12:37.890512",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای 403 - دسترسی غیرمجاز. اعتبار حساب خود را بررسی کنید."
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-09T10:13:02.639475",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای 403 - دسترسی غیرمجاز. اعتبار حساب خود را بررسی کنید."
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-09T14:16:24.620259",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "خطای Ollama: 500 - {\"error\":\"unable to load model: C:\\\\Users\\\\m.rajabi\\\\.ollama\\\\models\\\\blobs\\\\sha256-4c27e0f5b5adf02ac956c7322bd2ee7636fe3f45a8512c9aba5385242cb6e09a\"}"
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  },
+  {
+    "timestamp": "2026-06-09T14:17:21.960455",
+    "event_type": "error_occurred",
+    "description": "Error: ai_error",
+    "context": {
+      "chat_id": null,
+      "error_message": "زمان پاسخ‌دهی به پایان رسید. لطفاً دوباره تلاش کنید."
+    },
+    "result": "failure",
+    "lesson_learned": "Avoid: ai_error"
+  }
+]

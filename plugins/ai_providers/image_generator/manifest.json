@@ -1,0 +1,11 @@
+{
+    "id": "image_generator_v1",
+    "name": "Image Generator Plugin",
+    "version": "1.0.0",
+    "type": "ai_provider",
+    "author": "AI Agent Team",
+    "description": "تولید تصویر با استفاده از GapAPI (مدل gpt-image-2)",
+    "dependencies": ["requests"],
+    "entry_point": "plugin.py",
+    "enabled": true
+}

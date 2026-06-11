@@ -1,0 +1,231 @@
+[
+  {
+    "id": "66f7742cb4de919b",
+    "category": "code_pattern",
+    "title": "Pattern for: يک ماشين حساب مهندسي با کلاس ت",
+    "content": "برای ایجاد یک ماشین حساب مهندسی حرفه‌ای با استفاده از Type Hints و رعایت تمامی اصول کدنویسی حرفه‌ای، می‌توانیم از طراحی شی‌گرایی استفاده کنیم. در اینجا یک نمونه ساده از یک ماشین حساب مهندسی ارائه می‌شود که عملیات پایه و چند عملیات پیشرفته‌تر را انجام می‌دهد. این کد شامل تست‌های واحد نیز خواهد بود.\n\n```python\nimport math\nfrom typing import Union\n\nclass CalculatorError(Exception):\n    \"\"\"Custom exception class for Calculator errors.\"\"\"\n    pass\n\nclass BasicCalculator:\n    \"\"\"A basic calculator cla",
+    "tags": [
+      "يک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-28T12:14:57.757630"
+  },
+  {
+    "id": "1b77bf133786ea54",
+    "category": "code_pattern",
+    "title": "Pattern for: يک برنامه بنويس که اعداد يک تا",
+    "content": "برای نوشتن یک برنامه که اعداد 1 تا 10 را چاپ کند، می‌توانیم از یک کلاس ساده استفاده کنیم که مسئولیت چاپ اعداد را بر عهده دارد. این برنامه همچنین شامل استفاده از Type Hints، Docstring و Error Handling خواهد بود. در ادامه یک راه‌حل کامل ارائه می‌دهم:\n\n```python\nclass NumberPrinter:\n    \"\"\"A class to print numbers from a start to an end value.\n\n    Attributes:\n        start (int): The starting number.\n        end (int): The ending number.\n    \"\"\"\n\n    def __init__(self, start: int, end: int) -> Non",
+    "tags": [
+      "يک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-28T12:56:23.269430"
+  },
+  {
+    "id": "d2fa6ae74560f040",
+    "category": "code_pattern",
+    "title": "Pattern for: يک کد پايتون بنويس که اعداد يک",
+    "content": "برای نوشتن یک کد حرفه‌ای که اعداد یک تا ده را چاپ کند، می‌توانیم از کلاس‌ها و اصولی که در کدنویسی حرفه‌ای استفاده می‌شود بهره ببریم. در اینجا یک راه‌حل کامل و حرفه‌ای ارائه می‌شود:\n\n```python\nfrom typing import List\n\nclass NumberPrinter:\n    \"\"\"Class to print numbers from a start to an end value.\"\"\"\n\n    def __init__(self, start: int, end: int) -> None:\n        \"\"\"\n        Initializes the NumberPrinter with a start and end value.\n\n        Args:\n            start (int): The starting number.\n     ",
+    "tags": [
+      "يک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-28T13:11:08.245207"
+  },
+  {
+    "id": "46d8fc272c19958c",
+    "category": "code_pattern",
+    "title": "Pattern for: يک ماشين حساب ساده با جمع و تف",
+    "content": "برای نوشتن یک ماشین حساب ساده که قابلیت‌های جمع و تفریق را دارد، می‌توانیم از یک کلاس استفاده کنیم که عملیات مورد نظر را به صورت متد‌های داخلی پیاده‌سازی کند. همچنین می‌توانیم از الگوی طراحی \"Facade\" برای ساده‌سازی استفاده از کلاس‌ها بهره ببریم. در ادامه، با توجه به قوانین کدنویسی، یک نمونه پیاده‌سازی ارائه می‌دهم:\n\n```python\nfrom typing import Union\n\n\nclass CalculatorError(Exception):\n    \"\"\"Custom exception class for Calculator-related errors.\"\"\"\n    pass\n\n\nclass Addition:\n    \"\"\"Class to perf",
+    "tags": [
+      "يک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T09:42:27.766533"
+  },
+  {
+    "id": "5e9f57980e2c8e5f",
+    "category": "code_pattern",
+    "title": "Pattern for: يک ماشين حساب ساده بنويس",
+    "content": "برای ایجاد یک ماشین حساب ساده که عملیات اصلی جمع، تفریق، ضرب و تقسیم را انجام دهد، بهتر است از طراحی شی‌گرا (OOP) استفاده کنیم تا کد مقیاس‌پذیر و قابل نگهداری باشد. در ادامه، یک راه‌حل حرفه‌ای با رعایت قوانین کدنویسی ارائه می‌دهم:\n\n```python\nfrom typing import Union\n\nclass CalculatorError(Exception):\n    \"\"\"Custom exception class for Calculator errors.\"\"\"\n    pass\n\nclass Calculator:\n    \"\"\"A simple calculator class to perform basic arithmetic operations.\"\"\"\n\n    def add(self, a: Union[int, float",
+    "tags": [
+      "يک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T10:43:47.253089"
+  },
+  {
+    "id": "105fa9a22903a032",
+    "category": "code_pattern",
+    "title": "Pattern for: يه ماشين حساب بنويس",
+    "content": "برای ایجاد یک ماشین حساب حرفه‌ای و مقیاس‌پذیر، ابتدا باید به طراحی کلاس‌ها و ساختار کلی برنامه فکر کنیم. در اینجا یک پیاده‌سازی ساده اما کامل از یک ماشین حساب با استفاده از اصول شیءگرایی و رعایت قوانین کدنویسی ارائه می‌شود.\n\n### ساختار کلی برنامه:\n- یک کلاس اصلی به نام `Calculator` برای مدیریت عملیات اصلی ماشین حساب\n- استفاده از Design Pattern مناسب (مانند Strategy Pattern) برای عملیات مختلف\n- واحدهای تست برای اطمینان از صحت عملکرد\n\n```python\nfrom typing import Callable, Dict\nimport operator\n\ncl",
+    "tags": [
+      "يه"
+    ],
+    "confidence": 0.7,
+    "usage_count": 2,
+    "last_used": null,
+    "created_at": "2026-05-30T11:07:58.162186"
+  },
+  {
+    "id": "218b180d3e0f6480",
+    "category": "code_pattern",
+    "title": "Pattern for: يه ماشيين حساب بنويس",
+    "content": "برای ایجاد یک ماشین حساب ساده با رعایت اصول مهندسی نرم‌افزار حرفه‌ای، می‌توانیم از کلاس‌ها و مفاهیم شیءگرایی استفاده کنیم. در اینجا یک نمونه از پیاده‌سازی ماشین حساب با چهار عملیات اصلی (جمع، تفریق، ضرب و تقسیم) ارائه می‌شود.\n\n```python\nfrom typing import Union\n\nclass Calculator:\n    \"\"\"A simple calculator class to perform basic arithmetic operations.\"\"\"\n\n    def add(self, a: float, b: float) -> float:\n        \"\"\"Add two numbers.\n\n        Args:\n            a (float): The first number.\n          ",
+    "tags": [
+      "يه"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T11:19:55.372402"
+  },
+  {
+    "id": "9684d97fb0cc1357",
+    "category": "code_pattern",
+    "title": "Pattern for: يه ماشين حساب فوق پيشرفنه دارا",
+    "content": "برای نوشتن یک ماشین حساب پیشرفته با رابط کاربری گرافیکی، می‌توانیم از کتابخانه‌هایی مانند `Tkinter` در پایتون استفاده کنیم که به ما امکان ایجاد یک رابط کاربری گرافیکی ساده و کارا را می‌دهد. در اینجا یک نمونه پیاده‌سازی از یک ماشین حساب با رابط کاربری ساده ارائه می‌دهم. به یاد داشته باشید که برای رابط کاربری گرافیکی پیچیده‌تر، ممکن است به کتابخانه‌های دیگر مانند `PyQt` یا `Kivy` نیاز داشته باشید.\n\nابتدا کد ماشین حساب را به کلاس‌های مختلف تقسیم می‌کنیم:\n\n1. کلاس `Calculator` برای منطق محاسبات\n2. ک",
+    "tags": [
+      "يه"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T12:10:20.825569"
+  },
+  {
+    "id": "e4dfdae59ee46f3c",
+    "category": "code_pattern",
+    "title": "Pattern for: یک ماشین حساب با پنجره گرافیکی",
+    "content": "برای ساخت ماشین حساب با پنجره گرافیکی (GUI) با استفاده از کتابخانه `customtkinter`، ابتدا باید مطمئن شوید که این کتابخانه نصب شده است. اگر نصب نیست، می‌توانید با دستور زیر آن را نصب کنید:\n\n```bash\npip install customtkinter\n```\n\nدر ادامه، کد حرفه‌ای و کامل را ارائه می‌دهم که شامل تمام قوانین و اصول کدنویسی شما خواهد بود:\n\n### کد ماشین حساب با استفاده از customtkinter\n\n```python\nimport customtkinter as ctk\nfrom typing import Union\n\n\nclass Calculator(ctk.CTk):\n    \"\"\"\n    A GUI-based calculator bui",
+    "tags": [
+      "یک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T12:47:07.718416"
+  },
+  {
+    "id": "f5f882b180402756",
+    "category": "code_pattern",
+    "title": "Pattern for: یک تابع بنویس که دو عدد را با ",
+    "content": "در اینجا یک راه‌حل حرفه‌ای برای جمع دو عدد ارائه می‌شود، که شامل استفاده از Type Hints، Docstring، و رعایت اصول کدنویسی حرفه‌ای است:\n\n### کد:\n\n```python\nclass Calculator:\n    \"\"\"\n    A class to perform basic arithmetic operations.\n    \"\"\"\n\n    @staticmethod\n    def add_numbers(a: float, b: float) -> float:\n        \"\"\"\n        Adds two numbers and returns the result.\n\n        Args:\n            a (float): The first number.\n            b (float): The second number.\n\n        Returns:\n            flo",
+    "tags": [
+      "یک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T13:17:23.859096"
+  },
+  {
+    "id": "7efe0f92b8b996d3",
+    "category": "code_pattern",
+    "title": "Pattern for: یک برنامه مدیریت کتابخانه با ق",
+    "content": "در اینجا یک راه‌حل کامل و حرفه‌ای برای برنامه مدیریت کتابخانه ارائه می‌شود که تمام الزامات را رعایت می‌کند.\n\n### فایل اصلی برنامه: `library_manager.py`\n\n```python\nimport json\nfrom typing import List, Dict, Optional\nfrom collections import Counter\n\n\nclass Book:\n    \"\"\"\n    Represents a book in the library.\n\n    Attributes:\n        title (str): The title of the book.\n        author (str): The author of the book.\n        year (int): The publication year of the book.\n        genre (str): The genre o",
+    "tags": [
+      "یک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T13:45:19.696286"
+  },
+  {
+    "id": "34cccf471fb05801",
+    "category": "lesson",
+    "title": "کد را خط به خط بررسی کن. از print برای دیباگ استفا",
+    "content": {
+      "lesson": "کد را خط به خط بررسی کن. از print برای دیباگ استفاده کن.; کیفیت کد خوب است! 👍",
+      "context": "Tested: یک برنامه مدیریت کتابخانه با قابلیت‌های زیر بنویس:"
+    },
+    "tags": [
+      "auto_learned",
+      "test_result"
+    ],
+    "confidence": 0.8,
+    "usage_count": 11,
+    "last_used": null,
+    "created_at": "2026-05-30T13:49:27.177829"
+  },
+  {
+    "id": "6c507b8108acba20",
+    "category": "code_pattern",
+    "title": "Pattern for: یک نرم‌افزار مدیریت پروژه (Pro",
+    "content": "ایجاد چنین نرم‌افزاری یک پروژه پیچیده و کامل است که نیاز به زمان و تمرکز بالا دارد. با توجه به الزامات فنی، من یک نمونه اولیه از نرم‌افزار مدیریت پروژه را طراحی می‌کنم که پایه‌های اصلی را شامل شود. سپس می‌توانید آن را توسعه دهید، یا اگر نیاز به کمک بیشتری داشتید، می‌توانید از من بخواهید جزئیات بیشتری اضافه کنم.\n\n### فایل: `main.py`\n\n```python\nimport sqlite3\nimport tkinter as tk\nfrom tkinter import ttk, messagebox\nfrom datetime import datetime\nimport logging\nimport json\nimport threading\nfrom typi",
+    "tags": [
+      "یک"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T13:52:21.669077"
+  },
+  {
+    "id": "2835ce18fbc1c98b",
+    "category": "code_pattern",
+    "title": "Pattern for: کدی که دادی ناقص است. لطفاً کد",
+    "content": "نوشتن یک نرم‌افزار کامل مدیریت پروژه با تمام قابلیت‌های ذکر شده در یک پاسخ واحد امکان‌پذیر نیست زیرا نیازمند توضیحات مفصل، طراحی دقیق، و کدنویسی گسترده است. با این حال، من یک نسخه کامل‌تر و اجرایی از نرم‌افزار را ارائه می‌دهم که شامل تمامی قابلیت‌های اصلی باشد. این نسخه پایه‌ای است و می‌تواند بعدها با افزودن قابلیت‌های اضافی توسعه یابد.\n\n### فایل: `main.py`\n\n```python\nimport sqlite3\nimport threading\nimport json\nimport csv\nfrom datetime import datetime\nimport customtkinter as ctk\nfrom tkinter imp",
+    "tags": [
+      "کدی"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T13:53:12.140427"
+  },
+  {
+    "id": "631b064bcf52d99b",
+    "category": "code_pattern",
+    "title": "Pattern for: کد مدیریت پروژه که نوشتی ناقص ",
+    "content": "اکنون کد را اصلاح و تکمیل می‌کنم تا قابلیت افزودن پروژه و تسک به دیتابیس فراهم شود. همچنین جدول‌ها با داده‌های واقعی پر خواهند شد.\n\n### کد کامل و اصلاح‌شده: `main.py`\n```python\nimport sqlite3\nfrom tkinter import messagebox\nfrom tkinter import filedialog\nfrom typing import List, Dict\nimport customtkinter as ctk\nfrom datetime import datetime\n\n# تنظیمات اولیه CustomTkinter\nctk.set_appearance_mode(\"dark\")\nctk.set_default_color_theme(\"blue\")\n\nclass DatabaseManager:\n    \"\"\"مدیریت دیتابیس SQLite\"\"\"\n\n  ",
+    "tags": [
+      "کد"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-05-30T13:55:49.109571"
+  },
+  {
+    "id": "d2161518a9c5f60f",
+    "category": "lesson",
+    "title": "Avoid: ai_error",
+    "content": {
+      "lesson": "Avoid: ai_error",
+      "context": "Error: ai_error"
+    },
+    "tags": [
+      "auto_learned",
+      "error_occurred"
+    ],
+    "confidence": 0.8,
+    "usage_count": 1141,
+    "last_used": null,
+    "created_at": "2026-06-01T09:18:02.288397"
+  },
+  {
+    "id": "826f576e4004dbe1",
+    "category": "code_pattern",
+    "title": "Pattern for: ه من بگو چطور می‌توانم یک ماشی",
+    "content": "با این مثال، خودتان به صورت ساده از توابع و کلاسها به برنامه‌نویسی پایتون می‌توانند استفاده کنند. ابتدا، ما در نظر داریم چگونه می‌توانیم یک اتصال به جستجوی سرزمتی را بررسی کنیم:\n\n```python\nimport requests\n\ndef check_internet():\n    try:\n        response = requests.get('http://www.google.com', timeout=5)\n        if response.status_code == 200:\n            return True\n        else:\n            return False\n    except requests.ConnectionError:\n        return False\n\nif check_internet():\n    print(\"Y",
+    "tags": [
+      "ه"
+    ],
+    "confidence": 0.7,
+    "usage_count": 0,
+    "last_used": null,
+    "created_at": "2026-06-02T12:04:28.413314"
+  }
+]

@@ -1,0 +1,39 @@
+{
+    "id": "ollama_provider_v1",
+    "name": "Ollama AI Provider",
+    "version": "1.0.0",
+    "type": "ai_provider",
+    "author": "AI Agent Team",
+    "description": "ارائه دهنده هوش مصنوعی Ollama - مدل‌های محلی آفلاین",
+    "dependencies": ["requests"],
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "settings": {
+        "ollama_url": {
+            "type": "string",
+            "default": "http://localhost:11434",
+            "description": "آدرس سرور Ollama"
+        },
+        "model": {
+            "type": "string",
+            "default": "qwen2.5-coder:1.5b",
+            "description": "مدل پیش‌فرض"
+        },
+        "temperature": {
+            "type": "float",
+            "default": 0.7,
+            "min": 0.0,
+            "max": 1.5
+        },
+        "num_predict": {
+            "type": "int",
+            "default": 2000,
+            "description": "حداکثر توکن‌ها"
+        },
+        "context_size": {
+            "type": "int",
+            "default": 4096,
+            "description": "سایز متن"
+        }
+    }
+}

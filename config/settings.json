@@ -1,0 +1,30 @@
+{
+  "ai": {
+    "provider": "ollama",
+    "default_model": "qwen2.5-coder:1.5b",
+    "chat_provider": "ollama",
+    "coding_provider": "ollama",
+    "chat_model": "qwen3.5:latest",
+    "coding_model": "qwen2.5-coder:1.5b",
+    "system_prompt": "تو یک دستیار هوش مصنوعی حرفه‌ای هستی. کاملاً روان و صحیح به زبان فارسی پاسخ بده. پاسخ‌هات مختصر، مفید و دوستانه باشه.",
+    "temperature": 0.7,
+    "max_tokens": 2000,
+    "auto_select": false
+  },
+  "ui": {
+    "theme": "dark",
+    "font_size": 12,
+    "font_family": "Segoe UI",
+    "color_theme": "blue"
+  },
+  "security": {
+    "encrypt_keys": true,
+    "lock_app": false,
+    "guest_mode": false
+  },
+  "workspace": {
+    "default_path": "workspace",
+    "auto_save": true
+  },
+  "secrets": {}
+}

@@ -1,0 +1,33 @@
+{
+    "id": "software_builder_v1",
+    "name": "Software Builder Agent",
+    "version": "1.0.0",
+    "type": "agent",
+    "author": "AI Agent Team",
+    "description": "عامل هوشمند ساخت خودکار نرم‌افزار - می‌تواند پروژه‌ها را طراحی، کدنویسی، اجرا و دیباگ کند",
+    "dependencies": ["file_tool_v1", "terminal_tool_v1", "vscode_tool_v1", "gapapi_provider_v1"],
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "settings": {
+        "auto_debug": {
+            "type": "boolean",
+            "default": true,
+            "description": "رفع خودکار خطاها"
+        },
+        "max_retries": {
+            "type": "int",
+            "default": 3,
+            "description": "حداکثر تلاش برای رفع خطا"
+        },
+        "auto_open_vscode": {
+            "type": "boolean",
+            "default": true,
+            "description": "باز کردن خودکار پروژه در VS Code"
+        },
+        "auto_install_deps": {
+            "type": "boolean",
+            "default": true,
+            "description": "نصب خودکار وابستگی‌ها"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "id": "gapapi_provider_v1",
+    "name": "GapAPI AI Provider",
+    "version": "1.0.0",
+    "type": "ai_provider",
+    "author": "AI Agent Team",
+    "description": "ارائه دهنده هوش مصنوعی GapAPI (سرویس ایرانی)",
+    "dependencies": ["requests"],
+    "entry_point": "plugin.py",
+    "enabled": true,
+    "settings": {
+        "api_key": {
+            "type": "string",
+            "required": true,
+            "description": "کلید API GapAPI"
+        },
+        "model": {
+            "type": "string",
+            "default": "gpt-4o",
+            "description": "مدل پیش‌فرض"
+        },
+        "temperature": {
+            "type": "float",
+            "default": 0.7,
+            "min": 0.0,
+            "max": 1.5
+        },
+        "max_tokens": {
+            "type": "int",
+            "default": 2000,
+            "description": "حداکثر توکن‌ها"
+        },
+        "base_url": {
+            "type": "string",
+            "default": "https://api.gapapi.com/v1/chat/completions",
+            "description": "آدرس API"
+        }
+    }
+}

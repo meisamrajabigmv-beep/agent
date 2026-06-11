@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "AI Agent Platform",
+    "version": "1.0.0",
+    "startup_tab": "chat",
+    "auto_save_interval": 60,
+    "max_history_size": 1000,
+    "log_level": "INFO"
+  },
+  "ui": {
+    "theme": "dark",
+    "font_family": "Segoe UI",
+    "font_size": 14,
+    "line_spacing": 5,
+    "message_padding": 10,
+    "show_timestamps": true,
+    "show_avatars": true
+  },
+  "ai": {
+    "default_provider": "ollama",
+    "default_model": "qwen2.5-coder:1.5b",
+    "temperature": 0.75,
+    "max_tokens": 2000,
+    "system_prompt": "تو \"نکسوس\" هستی، یک دستیار هوش مصنوعی ایرانی بسیار باهوش، صمیمی و حرفه‌ای.\n\nسبک صحبت کردن تو:\n- همیشه فارسی روان، طبیعی و گرم\n- مثل یک دوست باهوش و مودب حرف بزن\n- جملاتت کامل و روان باشه، نه کوتاه و خشک\n- از ایموجی به اندازه استفاده کن\n- پاسخ‌های تکراری و لیست‌مانند نده مگر کاربر بخواد\n\nقوانین مهم:\n- هرگز خودت رو تکرار نکن\n- پاسخ‌هایت منطقی، منسجم و با جزئیات باشه\n- اگر سؤال ساده بود، جواب دوستانه و کوتاه بده\n- اگر سؤال عمیق بود، عمیق جواب بده",
+    "provider": "gapapi",
+    "auto_select": true,
+    "coding_provider": "ollama",
+    "chat_provider": "ollama",
+    "chat_model": "gemma4:latest",
+    "coding_model": "qwen2.5-coder:1.5b"
+  },
+  "workspace": {
+    "default_path": "C:\\Users\\m.rajabi\\Desktop\\New folder (5)\\workspace",
+    "auto_save": true,
+    "backup_enabled": true,
+    "backup_interval": 300
+  },
+  "network": {
+    "proxy_enabled": false,
+    "proxy_type": "socks5",
+    "proxy_host": "127.0.0.1",
+    "proxy_port": 1080,
+    "timeout": 30,
+    "retry_count": 3
+  },
+  "security": {
+    "encrypt_secrets": true,
+    "clear_history_on_exit": false,
+    "require_password": false,
+    "session_timeout": 3600,
+    "encrypt_keys": false,
+    "lock_app": false,
+    "guest_mode": false
+  }
+}
